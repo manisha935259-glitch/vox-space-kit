@@ -1,0 +1,7 @@
+{
+  "id": "trn_match_snap",
+  "v": "v1",
+  "type": "match_cut_snap",
+  "frames": 4,
+  "overrides": { "size": 1.0, "color": null, "speed": 1.0, "pos": [0.5, 0.5], "opacity": 1.0 }
+}
