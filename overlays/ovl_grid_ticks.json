@@ -1,0 +1,8 @@
+{
+  "id": "ovl_grid_ticks",
+  "v": "v1",
+  "effect": "minimal_grid_ticks",
+  "cell_px": 96,
+  "stroke_token": "border_subtle",
+  "overrides": { "size": 1.0, "color": null, "speed": 1.0, "pos": [0.5, 0.5], "opacity": 0.28 }
+}
