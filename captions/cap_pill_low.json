@@ -1,0 +1,8 @@
+{
+  "id": "cap_pill_low",
+  "v": "v1",
+  "layout": "lower_third_pill",
+  "border_token": "border_subtle",
+  "bg_token": "bg_panel",
+  "overrides": { "size": 0.95, "color": null, "speed": 1.0, "pos": [0.12, 0.86], "opacity": 0.9 }
+}
