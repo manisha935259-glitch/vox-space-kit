@@ -1,0 +1,8 @@
+{
+  "id": "cap_box_focus",
+  "v": "v1",
+  "layout": "boxed_focus_card",
+  "border_token": "accent_cyan",
+  "bg_token": "bg_panel",
+  "overrides": { "size": 1.05, "color": null, "speed": 1.0, "pos": [0.5, 0.82], "opacity": 0.95 }
+}
