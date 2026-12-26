@@ -1,0 +1,8 @@
+{
+  "id": "drw_arrow_ptr",
+  "v": "v1",
+  "rig": "arrow_pointer",
+  "stroke_token": "accent_amber",
+  "stroke_width_px": 3,
+  "overrides": { "size": 1.0, "color": null, "speed": 1.1, "pos": [0.5, 0.5], "opacity": 1.0 }
+}
