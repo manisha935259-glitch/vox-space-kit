@@ -1,0 +1,28 @@
+name: Render Kit Showcase MP4
+
+on:
+  workflow_dispatch:
+
+jobs:
+  render-mp4:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Build Showcase MP4
+        run: node preview/render-showcase.js
+
+      - name: Upload MP4 Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: vox-space-kit-v1-showcase
+          path: preview/vox-kit-showcase.mp4
