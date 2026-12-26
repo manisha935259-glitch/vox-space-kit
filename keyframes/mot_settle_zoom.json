@@ -1,0 +1,9 @@
+{
+  "id": "mot_settle_zoom",
+  "v": "v1",
+  "mode": "settle_zoom",
+  "ease_token": "ease_settle",
+  "start_scale": 1.0,
+  "end_scale": 1.14,
+  "overrides": { "size": 1.0, "color": null, "speed": 1.0, "pos": [0.5, 0.5], "opacity": 1.0 }
+}
