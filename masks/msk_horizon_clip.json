@@ -1,0 +1,7 @@
+{
+  "id": "msk_horizon_clip",
+  "v": "v1",
+  "shape": "horizon_clip",
+  "feather_px": 18,
+  "overrides": { "size": 0.6, "color": null, "speed": 1.0, "pos": [0.5, 0.62], "opacity": 1.0 }
+}
