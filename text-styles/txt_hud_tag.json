@@ -1,0 +1,8 @@
+{
+  "id": "txt_hud_tag",
+  "v": "v1",
+  "role": "hud_callout_tag",
+  "font_token": "font_mono",
+  "border_token": "border_subtle",
+  "overrides": { "size": 0.85, "color": null, "speed": 1.0, "pos": [0.15, 0.22], "opacity": 0.92 }
+}
