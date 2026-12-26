@@ -1,0 +1,7 @@
+{
+  "id": "d25_lens_push",
+  "v": "v1",
+  "rig": "lens_plane_push",
+  "plane_gap_px": 120,
+  "overrides": { "size": 1.0, "color": null, "speed": 1.05, "pos": [0.5, 0.5], "opacity": 1.0 }
+}
