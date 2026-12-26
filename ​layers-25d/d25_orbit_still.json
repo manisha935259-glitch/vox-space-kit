@@ -1,0 +1,7 @@
+{
+  "id": "d25_orbit_still",
+  "v": "v1",
+  "rig": "orbit_around_still",
+  "arc_deg": 10,
+  "overrides": { "size": 1.0, "color": null, "speed": 1.0, "pos": [0.5, 0.5], "opacity": 1.0 }
+}
