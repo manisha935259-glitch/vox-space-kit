@@ -1,0 +1,7 @@
+{
+  "id": "ovl_scan_subtle",
+  "v": "v1",
+  "effect": "subtle_scanlines",
+  "pitch_px": 4,
+  "overrides": { "size": 1.0, "color": null, "speed": 1.0, "pos": [0.5, 0.5], "opacity": 0.1 }
+}
