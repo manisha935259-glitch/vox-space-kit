@@ -1,0 +1,8 @@
+{
+  "id": "drw_connector",
+  "v": "v1",
+  "rig": "callout_connector",
+  "stroke_token": "accent_cyan",
+  "elbow_px": 28,
+  "overrides": { "size": 1.0, "color": null, "speed": 1.0, "pos": [0.5, 0.5], "opacity": 0.95 }
+}
