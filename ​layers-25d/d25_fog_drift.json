@@ -1,0 +1,7 @@
+{
+  "id": "d25_fog_drift",
+  "v": "v1",
+  "rig": "depth_fog_drift",
+  "fog_token": "bg_panel",
+  "overrides": { "size": 1.0, "color": null, "speed": 0.85, "pos": [0.5, 0.5], "opacity": 0.88 }
+}
