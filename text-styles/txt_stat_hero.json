@@ -1,0 +1,8 @@
+{
+  "id": "txt_stat_hero",
+  "v": "v1",
+  "role": "big_stat_number",
+  "font_token": "font_mono",
+  "accent_token": "accent_amber",
+  "overrides": { "size": 1.6, "color": null, "speed": 1.0, "pos": [0.5, 0.45], "opacity": 1.0 }
+}
