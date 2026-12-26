@@ -1,0 +1,7 @@
+{
+  "id": "ovl_dust_motes",
+  "v": "v1",
+  "effect": "dust_motes",
+  "count": 35,
+  "overrides": { "size": 1.0, "color": null, "speed": 0.8, "pos": [0.5, 0.5], "opacity": 0.25 }
+}
