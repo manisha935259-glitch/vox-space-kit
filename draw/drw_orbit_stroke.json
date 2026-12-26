@@ -1,1 +1,9 @@
+{
+  "id": "drw_orbit_stroke",
+  "v": "v1",
+  "rig": "orbit_stroke",
+  "stroke_token": "accent_cyan",
+  "stroke_width_px": 3,
+  "overrides": { "size": 1.0, "color": null, "speed": 1.0, "pos": [0.5, 0.5], "opacity": 0.95 }
+}
 
