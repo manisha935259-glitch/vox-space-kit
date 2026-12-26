@@ -1,0 +1,7 @@
+{
+  "id": "msk_radar_ring",
+  "v": "v1",
+  "shape": "radar_ring",
+  "ring_token": "accent_cyan",
+  "overrides": { "size": 0.36, "color": null, "speed": 1.0, "pos": [0.5, 0.5], "opacity": 0.9 }
+}
