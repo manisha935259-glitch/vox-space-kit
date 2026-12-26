@@ -1,0 +1,81 @@
+{
+  "version": "v1",
+  "universal_overrides": ["v", "size", "color", "speed", "pos", "opacity"],
+  "categories": {
+    "captions": [
+      "cap_bottom_bar",
+      "cap_word_focus",
+      "cap_pill_low",
+      "cap_top_strip",
+      "cap_box_focus",
+      "cap_quote_sub",
+      "cap_ghost_min"
+    ],
+    "text-styles": [
+      "txt_chapter_open",
+      "txt_stat_hero",
+      "txt_hud_tag",
+      "txt_mission_cite",
+      "txt_term_badge",
+      "txt_compare_hdr",
+      "txt_quote_card",
+      "txt_time_marker"
+    ],
+    "masks": [
+      "msk_reticle",
+      "msk_box_cut",
+      "msk_dim_focus",
+      "msk_split_frame",
+      "msk_horizon_clip",
+      "msk_twin_zone",
+      "msk_radar_ring"
+    ],
+    "transitions": [
+      "trn_cross_dissolve",
+      "trn_push_pan",
+      "trn_telemetry_wipe",
+      "trn_match_snap",
+      "trn_blur_drift",
+      "trn_curtain_v",
+      "trn_zoom_thru",
+      "trn_light_sweep"
+    ],
+    "keyframes": [
+      "mot_settle_zoom",
+      "mot_h_drift",
+      "mot_v_pan",
+      "mot_orbit_ease",
+      "mot_hold_push",
+      "mot_breathe",
+      "mot_dolly_in",
+      "mot_pullback"
+    ],
+    "draw": [
+      "drw_orbit_stroke",
+      "drw_arrow_ptr",
+      "drw_blueprint_box",
+      "drw_traj_arc",
+      "drw_scale_tick",
+      "drw_connector",
+      "drw_underline"
+    ],
+    "layers-25d": [
+      "d25_parallax_fg",
+      "d25_lens_push",
+      "d25_horizon_tilt",
+      "d25_fog_drift",
+      "d25_card_plate",
+      "d25_orbit_still",
+      "d25_multi_slide"
+    ],
+    "overlays": [
+      "ovl_film_grain",
+      "ovl_vignette",
+      "ovl_grid_ticks",
+      "ovl_scan_subtle",
+      "ovl_dust_motes",
+      "ovl_edge_hud",
+      "ovl_tint_wash"
+    ]
+  }
+}
