@@ -1,0 +1,8 @@
+{
+  "id": "mot_dolly_in",
+  "v": "v1",
+  "mode": "dolly_in",
+  "ease_token": "ease_settle",
+  "end_scale": 1.28,
+  "overrides": { "size": 1.0, "color": null, "speed": 1.1, "pos": [0.5, 0.5], "opacity": 1.0 }
+}
