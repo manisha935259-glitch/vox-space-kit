@@ -1,0 +1,8 @@
+{
+  "font_display": "Space Grotesk",
+  "font_body": "Inter",
+  "font_mono": "JetBrains Mono",
+  "min_caption_px": 28,
+  "default_caption_px": 42,
+  "safe_margin_px": 72
+}
