@@ -1,0 +1,8 @@
+{
+  "fps": 60,
+  "default_duration_s": 2.4,
+  "min_speed": 0.5,
+  "max_speed": 2.0,
+  "ease_settle": [0.22, 1, 0.36, 1],
+  "ease_linear": [0, 0, 1, 1]
+}
