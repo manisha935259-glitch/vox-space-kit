@@ -1,0 +1,7 @@
+{
+  "id": "d25_multi_slide",
+  "v": "v1",
+  "rig": "multi_plane_slide",
+  "stagger_s": 0.14,
+  "overrides": { "size": 1.0, "color": null, "speed": 1.05, "pos": [0.5, 0.5], "opacity": 1.0 }
+}
