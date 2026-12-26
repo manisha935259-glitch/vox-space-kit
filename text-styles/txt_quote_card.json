@@ -1,0 +1,8 @@
+{
+  "id": "txt_quote_card",
+  "v": "v1",
+  "role": "quote_card",
+  "font_token": "font_body",
+  "bg_token": "bg_panel",
+  "overrides": { "size": 1.15, "color": null, "speed": 0.95, "pos": [0.5, 0.5], "opacity": 0.94 }
+}
