@@ -1,0 +1,8 @@
+{
+  "id": "cap_quote_sub",
+  "v": "v1",
+  "layout": "quote_subtitle",
+  "font_token": "font_body",
+  "text_token": "text_muted",
+  "overrides": { "size": 0.95, "color": null, "speed": 0.9, "pos": [0.5, 0.87], "opacity": 0.9 }
+}
