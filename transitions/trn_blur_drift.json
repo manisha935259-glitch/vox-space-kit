@@ -1,0 +1,7 @@
+{
+  "id": "trn_blur_drift",
+  "v": "v1",
+  "type": "blur_drift",
+  "max_blur_px": 14,
+  "overrides": { "size": 1.0, "color": null, "speed": 1.0, "pos": [0.5, 0.5], "opacity": 1.0 }
+}
