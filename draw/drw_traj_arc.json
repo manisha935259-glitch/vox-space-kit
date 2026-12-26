@@ -1,0 +1,8 @@
+{
+  "id": "drw_traj_arc",
+  "v": "v1",
+  "rig": "trajectory_arc",
+  "stroke_token": "accent_cyan",
+  "curve_bend": 0.35,
+  "overrides": { "size": 1.0, "color": null, "speed": 1.0, "pos": [0.5, 0.5], "opacity": 0.95 }
+}
