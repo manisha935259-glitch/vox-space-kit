@@ -1,0 +1,7 @@
+{
+  "id": "msk_split_frame",
+  "v": "v1",
+  "shape": "split_screen_frame",
+  "divider_token": "accent_amber",
+  "overrides": { "size": 0.5, "color": null, "speed": 1.0, "pos": [0.5, 0.5], "opacity": 1.0 }
+}
