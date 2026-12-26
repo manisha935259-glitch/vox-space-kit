@@ -1,0 +1,7 @@
+{
+  "id": "d25_horizon_tilt",
+  "v": "v1",
+  "rig": "horizon_tilt",
+  "tilt_deg": 4.5,
+  "overrides": { "size": 1.0, "color": null, "speed": 0.95, "pos": [0.5, 0.5], "opacity": 1.0 }
+}
