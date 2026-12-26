@@ -1,0 +1,8 @@
+{
+  "id": "txt_compare_hdr",
+  "v": "v1",
+  "role": "comparison_header",
+  "font_token": "font_display",
+  "divider": true,
+  "overrides": { "size": 1.1, "color": null, "speed": 1.0, "pos": [0.5, 0.16], "opacity": 0.95 }
+}
