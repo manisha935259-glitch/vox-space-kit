@@ -1,0 +1,7 @@
+{
+  "id": "trn_curtain_v",
+  "v": "v1",
+  "type": "vertical_curtain",
+  "panel_token": "bg_void",
+  "overrides": { "size": 1.0, "color": null, "speed": 1.0, "pos": [0.5, 0.5], "opacity": 1.0 }
+}
