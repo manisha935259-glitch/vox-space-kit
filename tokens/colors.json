@@ -1,0 +1,10 @@
+{
+  "bg_void": "#06080D",
+  "bg_panel": "#0E1420",
+  "text_primary": "#F3F6FA",
+  "text_muted": "#9AA8BD",
+  "accent_cyan": "#38BDF8",
+  "accent_amber": "#F59E0B",
+  "accent_alert": "#EF4444",
+  "border_subtle": "rgba(243, 246, 250, 0.16)"
+}
