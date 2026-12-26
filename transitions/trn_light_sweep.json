@@ -1,0 +1,7 @@
+{
+  "id": "trn_light_sweep",
+  "v": "v1",
+  "type": "light_sweep",
+  "beam_token": "accent_amber",
+  "overrides": { "size": 1.0, "color": null, "speed": 1.0, "pos": [0.5, 0.5], "opacity": 0.85 }
+}
