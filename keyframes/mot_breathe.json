@@ -1,0 +1,7 @@
+{
+  "id": "mot_breathe",
+  "v": "v1",
+  "mode": "breathing_scale",
+  "amp_pct": 2.5,
+  "overrides": { "size": 1.0, "color": null, "speed": 0.9, "pos": [0.5, 0.5], "opacity": 1.0 }
+}
